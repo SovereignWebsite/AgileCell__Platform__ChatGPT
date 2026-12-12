@@ -1,0 +1,345 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Digital Me | Health Check study</title>
+<meta name="description" content="Explore five areas of a fictional wellbeing questionnaire across three visits in a 3D portrait.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Digital Me | Health Check study">
+<meta property="og:locale" content="en_GB">
+<meta property="og:url" content="https://sovereignwebsite.github.io/AgileCell__Platform__ChatGPT/digital-me/">
+<meta property="og:title" content="Digital Me | Health Check study">
+<meta property="og:description" content="Explore five areas of a fictional wellbeing questionnaire across three visits in a 3D portrait.">
+<meta property="og:image" content="https://sovereignwebsite.github.io/AgileCell__Platform__ChatGPT/assets/share/card-1200x630.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Digital Me | Health Check study">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Digital Me | Health Check study">
+<meta name="twitter:description" content="Explore five areas of a fictional wellbeing questionnaire across three visits in a 3D portrait.">
+<meta name="twitter:image" content="https://sovereignwebsite.github.io/AgileCell__Platform__ChatGPT/assets/share/card-1200x630.jpg">
+<link rel="canonical" href="https://sovereignwebsite.github.io/AgileCell__Platform__ChatGPT/digital-me/">
+<style>
+:root{color-scheme:dark;--sea:#84efda;--muted:#b4c8cf;--line:#25444f;--paper:#081621}
+*{box-sizing:border-box}
+body{background:var(--paper);color:#f1f8f8;margin:0;font:16px/1.45 system-ui,sans-serif}
+main,header{width:min(1280px,93%);margin:auto}
+header,.name,.lead,.visits,.rotate,.topline,label,.reading{display:flex;align-items:center;gap:12px}
+header{padding:20px 0;border-bottom:1px solid var(--line)}
+.name{font-size:21px;font-weight:660;letter-spacing:-.6px}
+svg,.caption,header b,strong{color:var(--sea)}
+header span,.caption,.guide,.topline,header b{font:600 12px/1.5 ui-monospace,monospace;text-transform:uppercase;letter-spacing:1.3px}
+header span{color:var(--muted);margin-left:12px}header b{margin-left:auto}
+.lead,.topline{justify-content:space-between}
+.lead{padding:28px 0 22px;flex-wrap:wrap}
+h1,h2,p{margin:0}h1,h2{font:normal clamp(36px,4vw,54px)/1.1 Georgia,serif;letter-spacing:-1.4px}
+h2{font-size:38px;margin:12px 0 20px}
+p,.guide,.topline,footer,label,.previous{color:var(--muted)}
+p{margin-top:5px}
+button{color:inherit;border:1px solid var(--line);background:#0b202d;font:600 14px/1.2 system-ui;cursor:pointer;border-radius:9px;padding:10px 14px;min-height:44px;min-width:44px}
+button[aria-pressed=true]{background:var(--sea);border-color:var(--sea);color:#052528}
+button:hover{border-color:var(--sea)}
+:focus-visible{outline:3px solid #ffda91;outline-offset:3px}
+.visits,.rotate{gap:5px}
+.grid{display:grid;grid-template-columns:1.55fr 1fr;gap:15px}
+section{border:1px solid var(--line);border-radius:20px;background:#0c212e}
+.stage{position:relative;isolation:isolate;background:radial-gradient(ellipse at 48% 44%,#143e4d 0%,#0b222f 50%,#07151f 90%);min-height:584px}
+canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:pan-y;cursor:grab;border-radius:20px}
+canvas:active{cursor:grabbing}
+.caption,.guide,.rotate,#topics button{position:absolute}
+.caption,.guide{top:20px;pointer-events:none}.caption{left:22px}.guide{right:22px}
+.rotate{bottom:15px;left:50%;transform:translateX(-50%);white-space:nowrap}
+.rotate button:first-child,.rotate button:last-child{font-size:19px}
+#topics button{top:var(--top);transform:translateY(-50%);border-radius:24px}
+#topics button:nth-child(odd){left:4%}#topics button:nth-child(even){right:4%}
+#summary{padding:28px;display:flex;flex-direction:column;min-width:0}
+#answers{margin-bottom:15px}
+article{border-top:1px solid var(--line);padding:13px 0}
+article p{font-size:14px;margin:0}
+.reading{justify-content:space-between;flex-wrap:wrap;gap:5px;margin-top:6px}
+.reading b{font-size:21px;font-weight:580}
+.previous{font-size:13px}
+label{padding-top:14px;border-top:1px solid var(--line);margin-top:auto;font-size:14px;cursor:pointer;min-height:48px}
+input{width:22px;height:22px;accent-color:var(--sea);flex-shrink:0;margin:0}
+footer{font-size:14px;padding:20px 0 36px}
+.skip{position:absolute;top:-200px;color:white;background:#103538;padding:12px}.skip:focus{top:4px;z-index:5}
+@media(max-width:970px){.grid{grid-template-columns:1.2fr 1fr}#summary{padding:20px}.stage{min-height:520px}#topics button{font-size:13px;padding:8px}#topics button:nth-child(odd){left:2%}#topics button:nth-child(even){right:2%}.guide{display:none}}
+@media(max-width:780px){.grid{grid-template-columns:1fr}.stage{min-height:500px}header span{display:none}.lead{padding:20px 0}.visits{width:100%}.visits button{flex:1}header b{letter-spacing:.5px;font-size:11px}header{padding:14px 0}#topics button{max-width:25%;font-size:12px;padding:6px}.caption{left:15px;top:13px}h2{margin:6px 0 14px}}
+
+.bars{display:flex;gap:6px;margin-top:8px}
+.bars button{flex:1;position:relative;font-size:12px;padding:6px 2px 12px;color:#deeff4;background:#122e3c;min-width:0;overflow:hidden}
+.bars button[aria-pressed=true]{background:#164345;color:#a9ffe8}
+.bars button:after{content:"";position:absolute;bottom:0;left:0;width:var(--v);height:5px;background:#91abbc}
+.bars button[aria-pressed=true]:after{background:var(--sea)}
+@media(max-width:970px){.stage{align-self:start;height:550px}.bars button{font-size:11px}}
+@media(max-width:780px){.stage{height:500px}}
+</style>
+</head>
+<body>
+<a class="skip" href="#summary">Skip to answers</a>
+<header><div class="name"><svg width="35" height="35" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18" fill="none" stroke="currentColor"/><ellipse cx="20" cy="20" rx="9" ry="18" fill="none" stroke="currentColor"/><path d="M2 20H38 M6 10H34 M6 30H34" stroke="currentColor"/></svg>Digital Me</div><span>Health Check &nbsp; / &nbsp; 01</span><b>Fictional visits</b></header>
+<main>
+<div class="lead"><div><h1>Your visit in 3D</h1><p>Explore the answers and see what changed.</p></div>
+<div class="visits" role="group" aria-label="Visit in November 2026"></div></div>
+<div class="grid">
+<section class="stage" aria-label="Interactive portrait">
+<canvas width="660" height="580" aria-hidden="true"></canvas>
+<div class="caption">01 &nbsp; / &nbsp; Sleep</div><div class="guide">Drag to turn</div>
+<div id="topics" role="group" aria-label="Questionnaire sections"></div>
+<div class="rotate"><button type="button" id="left" aria-label="Rotate left">↶</button><button type="button" id="reset">Front view</button><button type="button" id="right" aria-label="Rotate right">↷</button></div>
+</section>
+<section id="summary" aria-labelledby="section-title" tabindex="-1">
+<div class="topline"><span id="day"></span><span id="count"></span></div>
+<h2 id="section-title">Sleep</h2>
+<div id="answers" aria-live="polite"></div>
+<label><input id="private" type="checkbox"> Show four confidential sample answers</label>
+</section>
+</div>
+<footer><strong>Rehearsal only</strong> &nbsp; · &nbsp; Offline sample data. No account, records or uploads. The figure groups answers by topic. It does not represent organ health or provide medical advice.</footer>
+</main>
+<script>
+// Health Check schema v1 at 56d10eb. The demo has no import or persistence endpoint.
+(function (root) {
+'use strict';
+const fields = [
+  {"id": "sleep_hours", "text": "On a usual night, how many hours do you sleep?", "section": "Sleep", "unit": "hours", "type": "number", "min": 0, "max": 16, "step": 0.5, "confidential": false},
+  {"id": "sleep_quality", "text": "How would you rate your sleep quality?", "section": "Sleep", "unit": "1 to 5", "type": "scale", "min": 1, "max": 5, "step": 1, "confidential": false},
+  {"id": "wake_rested", "text": "Do you usually wake feeling rested?", "section": "Sleep", "unit": "", "type": "boolean", "confidential": false},
+  {"id": "exercise_days", "text": "On how many days a week do you exercise for 30 minutes or more?", "section": "Activity", "unit": "days a week", "type": "number", "min": 0, "max": 7, "step": 1, "confidential": false},
+  {"id": "steps_estimate", "text": "Roughly how many steps do you walk on a usual day?", "section": "Activity", "unit": "steps a day", "type": "number", "min": 0, "max": 40000, "step": 500, "confidential": false},
+  {"id": "sitting_hours", "text": "How many hours a day do you spend sitting?", "section": "Activity", "unit": "hours a day", "type": "number", "min": 0, "max": 20, "step": 0.5, "confidential": false},
+  {"id": "fruit_veg_portions", "text": "How many portions of fruit and vegetables do you eat on a usual day?", "section": "Food and drink", "unit": "portions a day", "type": "number", "min": 0, "max": 15, "step": 1, "confidential": false},
+  {"id": "water_glasses", "text": "How many glasses of water do you drink on a usual day?", "section": "Food and drink", "unit": "glasses a day", "type": "number", "min": 0, "max": 20, "step": 1, "confidential": false},
+  {"id": "caffeine_drinks", "text": "How many caffeinated drinks do you have on a usual day?", "section": "Food and drink", "unit": "drinks a day", "type": "number", "min": 0, "max": 15, "step": 1, "confidential": false},
+  {"id": "meal_pattern", "text": "How regular are your mealtimes?", "section": "Food and drink", "unit": "", "options": [{"value": "regular", "label": "Mostly regular"}, {"value": "mixed", "label": "Sometimes regular"}, {"value": "irregular", "label": "Mostly irregular"}], "type": "choice", "confidential": false},
+  {"id": "alcohol_units", "text": "How many units of alcohol do you drink in a usual week?", "section": "Habits", "unit": "units a week", "type": "number", "min": 0, "max": 100, "step": 1, "confidential": true},
+  {"id": "smoking", "text": "Do you currently smoke or vape?", "section": "Habits", "unit": "", "type": "boolean", "confidential": true},
+  {"id": "screen_time_hours", "text": "Outside work, how many hours a day do you spend on screens?", "section": "Habits", "unit": "hours a day", "type": "number", "min": 0, "max": 20, "step": 0.5, "confidential": false},
+  {"id": "stress", "text": "Over the last two weeks, how stressed have you felt?", "section": "Wellbeing", "unit": "1 to 5", "type": "scale", "min": 1, "max": 5, "step": 1, "confidential": true},
+  {"id": "mood", "text": "Over the last two weeks, how would you rate your mood?", "section": "Wellbeing", "unit": "1 to 5", "type": "scale", "min": 1, "max": 5, "step": 1, "confidential": true},
+  {"id": "energy", "text": "How would you rate your energy on a usual day?", "section": "Wellbeing", "unit": "1 to 5", "type": "scale", "min": 1, "max": 5, "step": 1, "confidential": false},
+  {"id": "social_contact", "text": "How often do you talk with friends or family?", "section": "Wellbeing", "unit": "", "options": [{"value": "most_days", "label": "Most days"}, {"value": "weekly", "label": "A few times a week"}, {"value": "rarely", "label": "Rarely"}], "type": "choice", "confidential": false},
+  {"id": "outdoor_minutes", "text": "How many minutes a day do you spend outdoors?", "section": "Wellbeing", "unit": "minutes a day", "type": "number", "min": 0, "max": 600, "step": 5, "confidential": false}];
+const visits = [
+  {
+    "synthetic": true,
+    "date": "2026-11-02",
+    "answers": {
+      "sleep_hours": 6,
+      "sleep_quality": 2,
+      "wake_rested": false,
+      "exercise_days": 2,
+      "steps_estimate": 4000,
+      "sitting_hours": 9,
+      "fruit_veg_portions": 3,
+      "water_glasses": 5,
+      "caffeine_drinks": 3,
+      "meal_pattern": "mixed",
+      "alcohol_units": 2,
+      "smoking": false,
+      "screen_time_hours": 4,
+      "stress": 3,
+      "mood": 3,
+      "energy": 2,
+      "social_contact": "weekly",
+      "outdoor_minutes": 20
+    }
+  },
+  {
+    "synthetic": true,
+    "date": "2026-11-09",
+    "answers": {
+      "sleep_hours": 6.5,
+      "sleep_quality": 3,
+      "wake_rested": true,
+      "exercise_days": 3,
+      "steps_estimate": 5500,
+      "sitting_hours": 7.5,
+      "fruit_veg_portions": 4,
+      "water_glasses": 6,
+      "caffeine_drinks": 2,
+      "meal_pattern": "regular",
+      "alcohol_units": 1,
+      "smoking": false,
+      "screen_time_hours": 3,
+      "stress": 2,
+      "mood": 4,
+      "energy": 3,
+      "social_contact": "weekly",
+      "outdoor_minutes": 35
+    }
+  },
+  {
+    "synthetic": true,
+    "date": "2026-11-16",
+    "answers": {
+      "sleep_hours": 7.5,
+      "sleep_quality": 4,
+      "wake_rested": true,
+      "exercise_days": 4,
+      "steps_estimate": 7500,
+      "sitting_hours": 6.5,
+      "fruit_veg_portions": 4,
+      "water_glasses": 8,
+      "caffeine_drinks": 1,
+      "meal_pattern": "regular",
+      "alcohol_units": 1,
+      "smoking": false,
+      "screen_time_hours": 3.5,
+      "stress": 2,
+      "mood": 4,
+      "energy": 4,
+      "social_contact": "most_days",
+      "outdoor_minutes": 50
+    }
+  }
+];
+const sections = [...new Set(fields.map(q=>q.section))];
+function project(visit,selected=[]) {
+  if (visit?.synthetic!==true || !Array.isArray(selected)) throw Error('Synthetic fixture required');
+  const nodes=sections.map(id=>({id,kind:'section'})),edges=[];
+  for (const q of fields) {
+    if (!selected.includes(q.id)) continue;
+    const v=visit.answers?.[q.id];
+    if (v===undefined) continue;
+    const ok=q.type==='boolean' ? typeof v==='boolean' :
+      q.type==='choice' ? q.options.some(o=>o.value===v) :
+      Number.isFinite(v) && q.min<=v && v<=q.max && Number.isInteger((v-q.min)/q.step);
+    if (!ok) throw Error('Invalid synthetic answer for '+q.id);
+    nodes.push({id:q.id,kind:'answer',value:v});
+    edges.push({from:q.section,to:q.id});
+  }
+  return {nodes,edges};
+}
+root.DigitalMe={fields,sections,visits,project};
+})(globalThis);
+</script>
+<script>
+(() => {
+'use strict';
+const {fields,sections,visits,project}=globalThis.DigitalMe;
+const $=s=>document.querySelector(s);
+const create=(tag,parent,content,cls)=>{
+ const el=document.createElement(tag); el.textContent=content;
+ if(cls) el.className=cls; parent.append(el); return el;
+};
+let visit=2,topic=0,yaw=-0.27;
+const levels=[.18,.70,.42,.55,.30];
+const dates=visits.map(v=>Number(v.date.slice(-2))+' Nov');
+const controls=(host,titles,fn)=>titles.map((title,i)=>{
+ const b=create('button',$(host),title);b.type='button';b.onclick=()=>{fn(i);show()};return b;
+});
+const timeline=controls('.visits',dates,i=>visit=i);
+const topics=controls('#topics',sections,i=>topic=i);
+topics.forEach((b,i)=>b.style.setProperty('--top',100*levels[i]+'%'));
+const format=(q,v)=>q.type==='boolean'?(v?'Yes':'No'):q.type==='choice'?q.options.find(o=>o.value===v).label:
+  q.type==='scale'?v+' / 5':v.toLocaleString('en-GB')+' '+q.unit;
+function show(){
+ const allowed=fields.filter(q=>!q.confidential||$('#private').checked).map(q=>q.id);
+ const graphs=visits.map(v=>project(v,allowed));
+ const current=graphs[visit],section=sections[topic];
+ topics.forEach((b,i)=>b.setAttribute('aria-pressed',String(i===topic)));
+ timeline.forEach((b,i)=>b.setAttribute('aria-pressed',String(i===visit)));
+ $('.caption').textContent='0'+(topic+1)+' / '+section;
+ $('#day').textContent=dates[visit]+' 2026';
+ $('#section-title').textContent=section;
+ $('#count').textContent=current.edges.length+' of '+fields.length+' visible';
+ const panel=$('#answers');panel.replaceChildren();
+ for(const q of fields.filter(f=>f.section===section)){
+  const node=current.nodes.find(n=>n.id===q.id);
+  const row=create('article',panel,'');
+  create('p',row,q.text);
+  const reading=create('div',row,'','reading');
+  if(!node){create('span',reading,'Hidden sample');continue}
+  create('b',reading,format(q,node.value));
+  if(typeof node.value==='number'){
+   const chart=create('div',row,'','bars');
+   chart.id='bars-'+q.id;
+   chart.setAttribute('aria-label','Fictional visits');
+   chart.setAttribute('role','group');
+   graphs.forEach((g,i)=>{
+    const item=g.nodes.find(n=>n.id===q.id);
+    const bar=create('button',chart,dates[i]+' · '+item.value);
+    bar.type='button';
+    bar.setAttribute('aria-pressed',String(i===visit));
+    bar.style.setProperty('--v',(100*item.value/q.max)+'%');
+    bar.onclick=()=>{visit=i;show();$('#bars-'+q.id).children[i].focus()};
+   });
+  }
+  if(visit){
+   const prev=graphs[visit-1].nodes.find(n=>n.id===q.id);
+   if(prev) create('span',reading,dates[visit-1]+' · '+format(q,prev.value),'previous');
+  }
+ }
+ draw();
+}
+// A surface of elliptical cross-sections. Radii, depth and centreline vary independently.
+const points=[];
+function surface(profile,sign=1){
+ for(let j=0;j<profile.length-1;j++){
+  const a=profile[j],b=profile[j+1],n=Math.max(2,Math.round((b[0]-a[0])*2));
+  for(let i=0;i<n;i++){
+   const [y,x,rx,rz,z]=a.map((v,k)=>v+(b[k]-v)*i/n);
+   const sides=Math.max(10,Math.round(Math.max(rx,rz)*7));
+   for(let k=0;k<sides;k++){
+    const t=k*2*Math.PI/sides;
+    points.push([sign*(x+rx*Math.cos(t)),y,z+rz*Math.sin(t),i%3===0]);
+   }
+  }
+ }
+}
+surface([[0,0,.4,.4,0],[1,0,2.5,3,0],[3,0,3.7,4.6,0],[7,0,3.8,4.8,.2],[10,0,3.1,4,1],[12,0,2.2,2.8,1.6],[13,0,2.6,3,.2],[16,0,3,3.6,0],[18,0,10,5,0],[21,0,11.5,6.5,0],[25,0,11.2,7.4,.5],[31,0,9,6.4,.4],[37,0,8,5.9,0],[43,0,9.5,6.7,0],[48,0,10,7,-.5],[51,0,8,5,0],[52,0,3,3,0]]);
+for(const s of [-1,1]){
+ surface([[18,10,.6,1,0],[20,11,3.1,3.7,0],[23,12.4,3.4,4,0],[30,14.7,2.9,3,0],[36,16.5,2.15,2.7,-.5],[40,17.9,2.5,2.9,0],[48,20,1.45,1.8,1.5],[51,20.9,1.8,2.1,2],[56,22,1,1.5,3],[57,22,.4,.6,3]],s);
+ surface([[44,5,4.5,5.8,0],[50,5.5,5,7,0],[57,6,4.4,5.6,.4],[67,6.6,2.9,3.8,1],[71,6.8,2.8,3.1,1],[76,7,3.2,4,-.3],[81,7.4,2.9,3.6,-.8],[93,8.2,1.6,2,-.6],[95,8.3,1.8,2.4,0],[98,8.8,2.3,5.1,2.4],[99.5,9,2.2,5.6,2.7],[100,9,1,3,3]],s);
+}
+const c=$('canvas'),ctx=c.getContext('2d');
+function draw(){
+ if(!ctx) return;
+ const w=c.clientWidth,h=c.clientHeight,d=Math.min(devicePixelRatio||1,2);
+ c.width=w*d;c.height=h*d;ctx.scale(d,d);
+ const x0=w/2,y0=50,scale=Math.min((h-130)/100,w/80),cos=Math.cos(yaw),sin=Math.sin(yaw);
+ const top=(h-100*scale-22)/2;
+ function line(a,b,colour){ctx.beginPath();ctx.strokeStyle=colour;ctx.moveTo(...a);ctx.lineTo(...b);ctx.stroke()}
+ for(let i=-8;i<=8;i++){
+  line([x0+i*w/16,0],[x0+i*w/16,h],'#94ebe909');
+  line([0,h/2+i*w/16],[w,h/2+i*w/16],'#94ebe909');
+ }
+ for(const r of [13,18,24]){
+  ctx.strokeStyle='#60f4db44';ctx.beginPath();ctx.ellipse(x0,top+100*scale,r*scale,r*scale*.13,0,0,7);ctx.stroke();
+ }
+ const selected=(topics[topic].offsetTop-top)/scale;
+ for(const [x,y,z,stripe] of points){
+  const depth=z*cos-x*sin,k=scale*180/(180-depth);
+  const sx=x0+(x*cos+z*sin)*k,sy=top+y0*scale+(y-y0)*k;
+  const focus=Math.abs(selected-y)<4;
+  ctx.globalAlpha=Math.max(.12,Math.min(1,.46+depth*.033+(stripe ? .22 : 0)));
+  ctx.fillStyle=focus?'#ffe4a3':stripe?'#aeffef':'#46cfcf';
+  const size=focus?1.7:1.18;
+  ctx.fillRect(sx,sy,size,size);
+ }
+ ctx.globalAlpha=1;
+ topics.forEach((b,i)=>{
+  const side=i%2?1:-1,y=b.offsetTop,edge=b.offsetLeft+(side===1?0:b.offsetWidth);
+  const target=x0+side*scale*(i===0?4:9);
+  line([edge,y],[target,y],i===topic?'#ffe0a6':'#5bbfbba8');
+  ctx.beginPath();ctx.arc(target,y,i===topic?5:3,0,7);
+  ctx.fillStyle=i===topic?'#ffe0a6':'#80dddb';ctx.fill();
+ });
+}
+$('#private').onchange=show;
+$('#left').onclick=()=>{yaw-=Math.PI/6;draw()};
+$('#right').onclick=()=>{yaw+=Math.PI/6;draw()};
+$('#reset').onclick=()=>{yaw=0;draw()};
+let last=null;
+c.onpointerdown=e=>{last=e.clientX;c.setPointerCapture(e.pointerId)};
+c.onpointermove=e=>{if(last!=null){yaw+=(e.clientX-last)*.015;last=e.clientX;draw()}};
+c.onlostpointercapture=c.onpointercancel=c.onpointerup=()=>{last=null};
+new ResizeObserver(draw).observe(c);
+show();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,9 @@
+{
+  "agent": "<assigned-id>",
+  "generation": "<generation>",
+  "role": "<role>",
+  "platform": "<platform>",
+  "project": "<project>",
+  "registered_utc": "<ISO-8601 UTC>",
+  "status": "self-registered"
+}
